@@ -1,0 +1,19 @@
+* {
+  color : whitesmoke;
+}
+body {
+  font-family: sans-serif;
+  margin: 20px;
+  color: whitesmoke;
+  background-color: #212121;
+}
+input {
+  color: #212121;
+}
+button {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  padding: 2.6px 20px;
+  cursor: pointer;
+}
