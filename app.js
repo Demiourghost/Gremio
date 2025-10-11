@@ -23,8 +23,11 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+const profile = require("./src/routes/profile");
+
 // usar rutas combinadas
 app.use('/', routes);
+app.use("/", profile);
 
 // 404
 app.use((req, res) => {

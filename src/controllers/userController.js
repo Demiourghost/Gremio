@@ -56,10 +56,15 @@ exports.login = async (req, res) => {
     if (!match) {
       return res.status(400).send('Contraseña incorrecta');
     }
-    req.session.userId = user.userID;  // aquí almacenas el id en la sesión
-    res.redirect('/dashboard');
+    req.session.userId = user.userID;
+    req.session.email = user.email;
+    req.session.photo = user.photo;
+    req.session.banner = user.banner;
+    req.session.username = user.username;
+    res.redirect('/');
   } catch (err) {
     console.error('Error en login:', err);
     res.status(500).send('Error en el servidor');
   }
 };
+
